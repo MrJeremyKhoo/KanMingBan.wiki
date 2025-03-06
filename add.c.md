@@ -1,9 +1,6 @@
-
-# Data Parser Module
-
 This module provides functions for parsing and manipulating data files.
 
-## `strreversechar` Function
+# `strreversechar` Function
 
 ```c
 char* strreversechar(char *ptr, char target);
